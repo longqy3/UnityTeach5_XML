@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+	<name>龙千玉</name>
+	<age>31</age>
+	<Item id="1" num="10"/>
+	<Friend>
+		<name>小明</name>
+		<age>18</age>
+	</Friend>
+	<Friend>
+		<name>小红</name>
+		<age>16</age>
+	</Friend>
+</Root>
